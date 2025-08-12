@@ -9,3 +9,17 @@ Content-Type: application/json
 {
     "Id": 1, "name": "name1", "desc": "desc1", "quantity":"1"
 }
+
+
+### List Product
+
+GET https://5feb01f4trial-ksm-qi0xlxyd-dev-demo-service-srv.cfapps.us10-001.hana.ondemand.com/odata/v4/CatalogueService/Products
+Content-Type: application/json
+
+### Create Product
+POST https://5feb01f4trial-ksm-qi0xlxyd-dev-demo-service-srv.cfapps.us10-001.hana.ondemand.com/odata/v4/CatalogueService/Products
+Content-Type: application/json
+
+{
+    "Id": 4, "name": "demo4", "desc": "desc4", "quantity":41
+}
