@@ -1,0 +1,11 @@
+### List Product
+GET http://localhost:8080/odata/v4/CatalogueService/Products
+Content-Type: application/json
+
+### Create Product
+POST http://localhost:8080/odata/v4/CatalogueService/Products
+Content-Type: application/json
+
+{
+    "Id": 1, "name": "name1", "desc": "desc1", "quantity":"1"
+}
